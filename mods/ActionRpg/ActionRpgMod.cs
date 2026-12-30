@@ -13,6 +13,7 @@ public sealed class ActionRpgMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         OriginalTexts.Add(context);
         ControlCore.Start(context, ControlSettings.ForActionRpg());
         context.Log("Action RPG initialized");
